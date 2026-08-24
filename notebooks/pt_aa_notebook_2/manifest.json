@@ -1,0 +1,172 @@
+{
+  "version": "pt_aa",
+  "notebook_number": 2,
+  "total_books": 41,
+  "total_words": 229901,
+  "books": [
+    {
+      "abbrev": "ez",
+      "words": 35102
+    },
+    {
+      "abbrev": "dn",
+      "words": 10686
+    },
+    {
+      "abbrev": "os",
+      "words": 4578
+    },
+    {
+      "abbrev": "jl",
+      "words": 1779
+    },
+    {
+      "abbrev": "am",
+      "words": 3689
+    },
+    {
+      "abbrev": "ob",
+      "words": 565
+    },
+    {
+      "abbrev": "jn",
+      "words": 1206
+    },
+    {
+      "abbrev": "mq",
+      "words": 2778
+    },
+    {
+      "abbrev": "na",
+      "words": 1158
+    },
+    {
+      "abbrev": "hc",
+      "words": 1366
+    },
+    {
+      "abbrev": "sf",
+      "words": 1469
+    },
+    {
+      "abbrev": "ag",
+      "words": 1000
+    },
+    {
+      "abbrev": "zc",
+      "words": 5528
+    },
+    {
+      "abbrev": "ml",
+      "words": 1661
+    },
+    {
+      "abbrev": "mt",
+      "words": 19943
+    },
+    {
+      "abbrev": "mc",
+      "words": 12494
+    },
+    {
+      "abbrev": "lc",
+      "words": 21508
+    },
+    {
+      "abbrev": "jo",
+      "words": 16505
+    },
+    {
+      "abbrev": "atos",
+      "words": 20676
+    },
+    {
+      "abbrev": "rm",
+      "words": 8709
+    },
+    {
+      "abbrev": "1co",
+      "words": 8555
+    },
+    {
+      "abbrev": "2co",
+      "words": 5506
+    },
+    {
+      "abbrev": "gl",
+      "words": 2857
+    },
+    {
+      "abbrev": "ef",
+      "words": 2786
+    },
+    {
+      "abbrev": "fp",
+      "words": 2079
+    },
+    {
+      "abbrev": "cl",
+      "words": 1849
+    },
+    {
+      "abbrev": "1ts",
+      "words": 1751
+    },
+    {
+      "abbrev": "2ts",
+      "words": 966
+    },
+    {
+      "abbrev": "1tm",
+      "words": 2151
+    },
+    {
+      "abbrev": "2tm",
+      "words": 1510
+    },
+    {
+      "abbrev": "tt",
+      "words": 858
+    },
+    {
+      "abbrev": "fm",
+      "words": 412
+    },
+    {
+      "abbrev": "hb",
+      "words": 6298
+    },
+    {
+      "abbrev": "tg",
+      "words": 2111
+    },
+    {
+      "abbrev": "1pe",
+      "words": 2239
+    },
+    {
+      "abbrev": "2pe",
+      "words": 1400
+    },
+    {
+      "abbrev": "1jo",
+      "words": 2256
+    },
+    {
+      "abbrev": "2jo",
+      "words": 270
+    },
+    {
+      "abbrev": "3jo",
+      "words": 283
+    },
+    {
+      "abbrev": "jd",
+      "words": 575
+    },
+    {
+      "abbrev": "ap",
+      "words": 10789
+    }
+  ]
+}

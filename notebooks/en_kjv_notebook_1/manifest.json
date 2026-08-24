@@ -1,0 +1,96 @@
+{
+  "version": "en_kjv",
+  "notebook_number": 1,
+  "total_books": 22,
+  "total_words": 472109,
+  "books": [
+    {
+      "abbrev": "gn",
+      "words": 40383
+    },
+    {
+      "abbrev": "ex",
+      "words": 33745
+    },
+    {
+      "abbrev": "lv",
+      "words": 25242
+    },
+    {
+      "abbrev": "nm",
+      "words": 33834
+    },
+    {
+      "abbrev": "dt",
+      "words": 29294
+    },
+    {
+      "abbrev": "js",
+      "words": 19389
+    },
+    {
+      "abbrev": "jud",
+      "words": 20096
+    },
+    {
+      "abbrev": "rt",
+      "words": 2731
+    },
+    {
+      "abbrev": "1sm",
+      "words": 26508
+    },
+    {
+      "abbrev": "2sm",
+      "words": 22073
+    },
+    {
+      "abbrev": "1kgs",
+      "words": 25835
+    },
+    {
+      "abbrev": "2kgs",
+      "words": 24717
+    },
+    {
+      "abbrev": "1ch",
+      "words": 21822
+    },
+    {
+      "abbrev": "2ch",
+      "words": 27693
+    },
+    {
+      "abbrev": "ezr",
+      "words": 7968
+    },
+    {
+      "abbrev": "ne",
+      "words": 11043
+    },
+    {
+      "abbrev": "et",
+      "words": 6070
+    },
+    {
+      "abbrev": "job",
+      "words": 20208
+    },
+    {
+      "abbrev": "ps",
+      "words": 47972
+    },
+    {
+      "abbrev": "prv",
+      "words": 16544
+    },
+    {
+      "abbrev": "ec",
+      "words": 6049
+    },
+    {
+      "abbrev": "so",
+      "words": 2893
+    }
+  ]
+}

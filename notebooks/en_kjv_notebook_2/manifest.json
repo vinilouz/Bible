@@ -1,0 +1,184 @@
+{
+  "version": "en_kjv",
+  "notebook_number": 2,
+  "total_books": 44,
+  "total_words": 361558,
+  "books": [
+    {
+      "abbrev": "is",
+      "words": 40171
+    },
+    {
+      "abbrev": "jr",
+      "words": 44912
+    },
+    {
+      "abbrev": "lm",
+      "words": 3668
+    },
+    {
+      "abbrev": "ez",
+      "words": 41850
+    },
+    {
+      "abbrev": "dn",
+      "words": 12567
+    },
+    {
+      "abbrev": "ho",
+      "words": 5723
+    },
+    {
+      "abbrev": "jl",
+      "words": 2165
+    },
+    {
+      "abbrev": "am",
+      "words": 4591
+    },
+    {
+      "abbrev": "ob",
+      "words": 730
+    },
+    {
+      "abbrev": "jn",
+      "words": 1465
+    },
+    {
+      "abbrev": "mi",
+      "words": 3488
+    },
+    {
+      "abbrev": "na",
+      "words": 1485
+    },
+    {
+      "abbrev": "hk",
+      "words": 1729
+    },
+    {
+      "abbrev": "zp",
+      "words": 1740
+    },
+    {
+      "abbrev": "hg",
+      "words": 1171
+    },
+    {
+      "abbrev": "zc",
+      "words": 6995
+    },
+    {
+      "abbrev": "ml",
+      "words": 1931
+    },
+    {
+      "abbrev": "mt",
+      "words": 24109
+    },
+    {
+      "abbrev": "mk",
+      "words": 15428
+    },
+    {
+      "abbrev": "lk",
+      "words": 26367
+    },
+    {
+      "abbrev": "jo",
+      "words": 19319
+    },
+    {
+      "abbrev": "act",
+      "words": 24690
+    },
+    {
+      "abbrev": "rm",
+      "words": 9869
+    },
+    {
+      "abbrev": "1co",
+      "words": 9830
+    },
+    {
+      "abbrev": "2co",
+      "words": 6312
+    },
+    {
+      "abbrev": "gl",
+      "words": 3179
+    },
+    {
+      "abbrev": "eph",
+      "words": 3169
+    },
+    {
+      "abbrev": "ph",
+      "words": 2303
+    },
+    {
+      "abbrev": "cl",
+      "words": 2090
+    },
+    {
+      "abbrev": "1ts",
+      "words": 1931
+    },
+    {
+      "abbrev": "2ts",
+      "words": 1076
+    },
+    {
+      "abbrev": "1tm",
+      "words": 2380
+    },
+    {
+      "abbrev": "2tm",
+      "words": 1767
+    },
+    {
+      "abbrev": "tt",
+      "words": 991
+    },
+    {
+      "abbrev": "phm",
+      "words": 439
+    },
+    {
+      "abbrev": "hb",
+      "words": 7282
+    },
+    {
+      "abbrev": "jm",
+      "words": 2444
+    },
+    {
+      "abbrev": "1pe",
+      "words": 2568
+    },
+    {
+      "abbrev": "2pe",
+      "words": 1615
+    },
+    {
+      "abbrev": "1jo",
+      "words": 2584
+    },
+    {
+      "abbrev": "2jo",
+      "words": 324
+    },
+    {
+      "abbrev": "3jo",
+      "words": 314
+    },
+    {
+      "abbrev": "jd",
+      "words": 615
+    },
+    {
+      "abbrev": "re",
+      "words": 12182
+    }
+  ]
+}

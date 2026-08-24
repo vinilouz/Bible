@@ -1,0 +1,108 @@
+{
+  "version": "pt_aa",
+  "notebook_number": 1,
+  "total_books": 25,
+  "total_words": 468682,
+  "books": [
+    {
+      "abbrev": "gn",
+      "words": 33722
+    },
+    {
+      "abbrev": "ex",
+      "words": 28637
+    },
+    {
+      "abbrev": "lv",
+      "words": 20804
+    },
+    {
+      "abbrev": "nm",
+      "words": 28646
+    },
+    {
+      "abbrev": "dt",
+      "words": 24564
+    },
+    {
+      "abbrev": "js",
+      "words": 16224
+    },
+    {
+      "abbrev": "jz",
+      "words": 16366
+    },
+    {
+      "abbrev": "rt",
+      "words": 2174
+    },
+    {
+      "abbrev": "1sm",
+      "words": 22258
+    },
+    {
+      "abbrev": "2sm",
+      "words": 18221
+    },
+    {
+      "abbrev": "1rs",
+      "words": 21772
+    },
+    {
+      "abbrev": "2rs",
+      "words": 20622
+    },
+    {
+      "abbrev": "1cr",
+      "words": 18123
+    },
+    {
+      "abbrev": "2cr",
+      "words": 23408
+    },
+    {
+      "abbrev": "ed",
+      "words": 6700
+    },
+    {
+      "abbrev": "ne",
+      "words": 9423
+    },
+    {
+      "abbrev": "et",
+      "words": 5235
+    },
+    {
+      "abbrev": "jó",
+      "words": 16710
+    },
+    {
+      "abbrev": "sl",
+      "words": 38660
+    },
+    {
+      "abbrev": "pv",
+      "words": 14229
+    },
+    {
+      "abbrev": "ec",
+      "words": 5268
+    },
+    {
+      "abbrev": "ct",
+      "words": 2578
+    },
+    {
+      "abbrev": "is",
+      "words": 33349
+    },
+    {
+      "abbrev": "jr",
+      "words": 37918
+    },
+    {
+      "abbrev": "lm",
+      "words": 3071
+    }
+  ]
+}
